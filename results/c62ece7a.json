@@ -36,7 +36,7 @@
         {
           "title": "config",
           "node_id": "0005",
-          "summary": "## config\n\n- **model**: deepseek-chat\n- **language**: Chinese",
+          "summary": "## config\n\n- **model**: deepseek-v4-flash\n- **language**: Chinese",
           "line_num": 23
         }
       ]

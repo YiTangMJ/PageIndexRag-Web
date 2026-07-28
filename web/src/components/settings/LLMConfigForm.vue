@@ -59,7 +59,7 @@ async function save() {
 
     <div class="llm-config__field">
       <label>Model Name</label>
-      <input v-model="model" type="text" placeholder="deepseek-chat" />
+      <input v-model="model" type="text" placeholder="deepseek-v4-flash" />
     </div>
 
     <div class="llm-config__field">

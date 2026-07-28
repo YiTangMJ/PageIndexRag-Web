@@ -222,7 +222,7 @@ npm run dev
 **可配置项**：
 - API Key
 - API Base URL（支持 OpenAI 兼容接口）
-- 模型名称（如 `deepseek-chat`、`gpt-4o` 等）
+- 模型名称（如 `deepseek-v4-flash`、`gpt-4o` 等）
 
 **操作步骤**：
 1. 点击右上角"Settings"图标
@@ -286,7 +286,7 @@ API_BASE_URL=https://api.deepseek.com  # 可选，OpenAI 兼容接口
 
 **LLM 配置** (`pageindex/config.yaml`)：
 ```yaml
-model: "deepseek-chat"           # 模型名称
+model: "deepseek-v4-flash"           # 模型名称
 toc_check_page_num: 20            # 检查目录的页数（PDF）
 max_page_num_each_node: 10        # 每个节点最大页数（PDF）
 max_token_num_each_node: 20000    # 每个节点最大 token 数
